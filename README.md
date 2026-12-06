@@ -70,7 +70,7 @@ Semaphore 提供任务执行入口；资产状态随交付过程在 NetBox 中�
 ### 1. 获取项目
 
 ```bash
-git clone https://github.com/bicyclethinker/-Kubernetes-.git aliyun-k8s-platform
+git clone https://github.com/bicyclethinker/cloud-iac-kubernetes-gitops.git aliyun-k8s-platform
 cd aliyun-k8s-platform
 ```
 
@@ -162,7 +162,7 @@ docker compose --project-directory platform --env-file platform/.env -f platform
 `gitops/application.yaml` 当前保留了教学占位地址。使用本仓库时，将其中的 `spec.source` 调整为：
 
 ```yaml
-repoURL: https://github.com/bicyclethinker/-Kubernetes-.git
+repoURL: https://github.com/bicyclethinker/cloud-iac-kubernetes-gitops.git
 targetRevision: main
 path: gitops/apps/demo
 ```
